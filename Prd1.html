@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Producto - BIMAF</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/Logo-removebg-preview.png" type="image/jpeg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+</head>
+
+<body>
+
+<header>
+  
+  <a href="index.html" class="logo">BIMAF robotics</a>
+  <nav class="navbar">
+        <ul>
+            <li>
+                <a href="index.html" title="Inicio">
+                    <span class="material-symbols-outlined">home</span>
+                    Inicio
+                </a>
+            </li>
+            <li><a href="Productos.html"><span class="material-symbols-outlined">
+precision_manufacturing
+</span>Productos</a></li>
+            
+            <li><a href="Nosotros.html"><span class="material-symbols-outlined">
+groups
+</span>Nosotros</a></li>
+            <li><a href="Contactos.html"><span class="material-symbols-outlined">
+call
+</span>Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+  <div id="cart-panel" class="cart-panel">
+  <h2>Carrito</h2>
+
+  <div id="cart-items"></div>
+
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+</div>
+
+<section class="producto-detalle">
+
+  <!-- IMAGEN -->
+  <div class="producto-img">
+    <img src="Img/Brz1.jpg" alt="brazo">
+  </div>
+
+  <!-- INFO -->
+  <div class="producto-info">
+    <h2>Brazo Robótico Industrial Articulado</h2>
+
+    <p class="precio">$3.500.000</p>
+
+    <p>
+      Optimiza tus procesos con este brazo robótico de alta precisión y gran versatilidad.
+Diseñado para tareas industriales eficientes, seguras y de alto rendimiento.
+    </p>
+    <button onclick="agregarCarrito()">Comprar</button>
+  </div>
+
+</section>
+
+</main>
+
+<script>
+function agregarCarrito(){
+  alert("Producto agregado al carrito 🛒");
+}
+
+</script>
+
+</body>
+</html>
